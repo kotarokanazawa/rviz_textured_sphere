@@ -1,4 +1,12 @@
 # RViz textured sphere plugin
+
+## Interactive panorama panel (ROS 2)
+
+Add `rviz_textured_sphere/PanoramaPanel` from RViz's **Panels > Add New Panel**.
+It converts an equirectangular `sensor_msgs/Image` to a low-distortion
+rectilinear view. Left-drag changes yaw/pitch, the mouse wheel changes the field
+of view, and double-click resets the direction and FOV. The default topic is
+`/camera360/image_raw` and may be edited in the panel.
 This RViz plugin takes two panospheric images and blends them on a skysphere. The sphere is created directly in OGRE and blending is GL-accelerated. Credit goes to Felipe Bacim whos rviz\_textured\_quads package helped me to get started.
 
 ![](media/rviz_textured_sphere_demo.gif)

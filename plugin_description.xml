@@ -1,9 +1,14 @@
-<library path="lib/librviz_textured_sphere">
+<library path="rviz_textured_sphere">
   <class name="rviz_textured_sphere/SphereDisplay"
-         type="rviz::SphereDisplay"
-         base_class_type="rviz::Display">
+         type="rviz_textured_sphere::SphereDisplay"
+         base_class_type="rviz_common::Display">
     <description>
       This display plugin creates a sphere with dynamic texture.
     </description>
+  </class>
+  <class name="rviz_textured_sphere/PanoramaPanel"
+         type="rviz_textured_sphere::PanoramaPanel"
+         base_class_type="rviz_common::Panel">
+    <description>Interactive 360-degree equirectangular image viewer.</description>
   </class>
 </library>
